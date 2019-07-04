@@ -7,9 +7,8 @@ To install the Angular CLI:
 > npm install -g @angular/cli
 
 Create and run a new project:
-> ng new my-project
-
-> cd my-project
-> ng serve
-> ng serve --open
+`ng new my-project`
+`cd my-project`
+`ng serve`
+`ng serve --open`
 
