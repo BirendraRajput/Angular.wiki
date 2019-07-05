@@ -14,6 +14,7 @@ The Angular CLI(command-line interface) is a tool to initialize, develop, scaffo
  cd my-project
  ng serve
  ng serve --open
+ Control+C then after Y to stop processing
 ```
 >Running unit tests:
 ```
